@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-11-29T05:33:09.738917",
+  "video_url": "https://youtube.com/shorts/vA7InBsUjkE?feature=share",
+  "video_id": "vA7InBsUjkE",
+  "risk_level": "high",
+  "confidence": 0.8,
+  "indicators": [
+    "Numerical discrepancies detected"
+  ],
+  "similar_videos_count": 1,
+  "top_similar_videos": [
+    {
+      "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+      "channel": "Shriyush",
+      "similarity": 0.67,
+      "url": "https://youtube.com/watch?v=mwZKqllX6CE"
+    }
+  ],
+  "llm_assessment": "The video appears to be a promotional advertisement for a hackathon event in Pune, and the information provided seems to be factual and related to the event. However, without further context or verification of the event's legitimacy, there is a low to moderate risk of potential misinformation, such as inaccurate event details or misleading prize information.",
+  "recommendations": [
+    "High risk detected - verify content with original sources",
+    "Check for numerical discrepancies",
+    "Report suspicious videos if confirmed fake"
+  ]
+}

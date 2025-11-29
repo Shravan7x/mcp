@@ -1,0 +1,241 @@
+uv venv
+
+.venv\Scripts\Activate.ps1
+uv pip install -r requirements.txt
+
+
+
+# Deepfake & Misinformation Detection System
+
+A multi-agent system using LangGraph and MCP (Model Context Protocol) servers to detect deepfakes and misinformation in videos.
+
+## Features
+
+- **Multi-Agent Architecture**: Coordinated agents for different analysis tasks
+- **Video Processing**: Extract metadata and transcripts using Groq's Whisper API
+- **YouTube Integration**: Search for similar videos and compare content
+- **Transcript Analysis**: Deep comparison of transcripts to detect discrepancies
+- **Misinformation Detection**: AI-powered analysis of potential fake content
+- **Comprehensive Reports**: JSON and human-readable reports with actionable insights
+
+## Architecture
+
+### Agents
+
+1. **Manager Agent**: Orchestrates the entire workflow
+2. **Video Processing Agent**: Extracts metadata and transcripts
+3. **YouTube Search Agent**: Finds similar videos on YouTube
+4. **Comparison Agent**: Compares transcripts and metadata
+5. **Misinformation Detection Agent**: Analyzes for fake content
+6. **Report Generation Agent**: Creates final comprehensive reports
+
+### MCP Servers
+
+- **video-tools**: Video extraction and processing tools
+- **transcript-tools**: Transcript comparison and analysis tools
+- **youtube-tools**: YouTube search and metadata fetching tools
+
+## Installation
+
+### Prerequisites
+
+- Python 3.10+
+- FFmpeg (for video processing)
+- Groq API Key
+- YouTube Data API Key
+
+### Install FFmpeg
+
+**Ubuntu/Debian:**
+```bash
+sudo apt update
+sudo apt install ffmpeg
+```
+
+**macOS:**
+```bash
+brew install ffmpeg
+```
+
+**Windows:**
+Download from [ffmpeg.org](https://ffmpeg.org/download.html)
+
+### Install Python Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Configure Environment
+
+1. Copy `.env.example` to `.env`:
+```bash
+cp .env.example .env
+```
+
+2. Add your API keys to `.env`:
+```
+GROQ_API_KEY=your_groq_api_key_here
+YT_API_KEY=your_youtube_api_key_here
+```
+
+## Usage
+
+### Analyze a Video File
+
+```bash
+python main.py --video path/to/video.mp4
+```
+
+### Analyze a YouTube Video
+
+```bash
+python main.py --video "https://youtube.com/watch?v=VIDEO_ID"
+```
+
+### Specify Output File
+
+```bash
+python main.py --video path/to/video.mp4 --output my_report.json
+```
+
+## Example Output
+
+```json
+{
+  "analysis_timestamp": "2025-01-15T10:30:00",
+  "video_path": "sample_video.mp4",
+  "video_metadata": {
+    "duration": 120.5,
+    "resolution": "1920x1080",
+    "fps": 30
+  },
+  "misinformation_analysis": {
+    "risk_level": "medium",
+    "confidence": 0.65,
+    "indicators": [
+      "Found 2 highly similar videos on YouTube",
+      "Numerical discrepancies detected"
+    ]
+  },
+  "recommendations": [
+    "Review matched videos for authenticity",
+    "Cross-reference claims with trusted sources"
+  ],
+  "top_similar_videos": [
+    {
+      "title": "Similar Video Title",
+      "channel": "Channel Name",
+      "similarity_score": 0.85,
+      "url": "https://youtube.com/watch?v=..."
+    }
+  ]
+}
+```
+
+## Project Structure
+
+```
+deepfake-detection-system/
+├── mcp_servers/              # MCP server implementations
+│   ├── video_tools_server.py
+│   ├── transcript_tools_server.py
+│   └── youtube_tools_server.py
+├── agents/                   # Agent implementations (optional modular structure)
+├── utils/                    # Utility modules
+│   ├── video_utils.py
+│   ├── youtube_utils.py
+│   └── text_utils.py
+├── config/                   # Configuration
+│   └── settings.py
+├── main.py                   # Main entry point
+├── requirements.txt
+├── .env.example
+└── README.md
+```
+
+## How It Works
+
+1. **Input**: User provides a video file or YouTube URL
+2. **Video Processing**: Extract metadata and generate transcript using Groq Whisper
+3. **YouTube Search**: Search for similar videos using keywords from transcript
+4. **Comparison**: Compare transcripts, titles, and descriptions
+5. **Analysis**: Detect discrepancies, numerical differences, and potential misinformation
+6. **Report**: Generate comprehensive JSON report with findings and recommendations
+
+## Key Technologies
+
+- **LangGraph**: Agent workflow orchestration
+- **MCP (Model Context Protocol)**: Modular tool architecture
+- **Groq**: LLM reasoning and Whisper ASR
+- **YouTube Data API**: Video search and metadata
+- **FFmpeg**: Video/audio processing
+- **scikit-learn**: Text similarity analysis
+
+## Development
+
+### Running MCP Servers Individually
+
+```bash
+# Video tools server
+python mcp_servers/video_tools_server.py
+
+# Transcript tools server
+python mcp_servers/transcript_tools_server.py
+
+# YouTube tools server
+python mcp_servers/youtube_tools_server.py
+```
+
+### Testing
+
+```bash
+# Test with a sample video
+python main.py --video samples/test_video.mp4 --output test_report.json
+```
+
+## Limitations
+
+- Currently focuses on transcript and metadata analysis
+- Does not include facial recognition or visual deepfake detection
+- Requires valid API keys for Groq and YouTube
+- YouTube caption extraction requires OAuth (currently limited)
+
+## Future Enhancements
+
+- Visual deepfake detection using CLIP or face-recognition
+- Audio deepfake detection
+- Real-time video stream analysis
+- Web interface
+- Database storage for historical analysis
+- Enhanced LLM reasoning with multiple models
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## License
+
+MIT License
+
+## Troubleshooting
+
+### FFmpeg not found
+Ensure FFmpeg is installed and in your system PATH.
+
+### API Key errors
+Verify your API keys in the `.env` file are correct and have proper permissions.
+
+### Memory issues with large videos
+Adjust `MAX_VIDEO_SIZE_MB` in `.env` or process videos in chunks.
+
+### YouTube quota exceeded
+YouTube Data API has daily quota limits. Monitor your usage in Google Cloud Console.
+
+## Support
+
+For issues and questions, please open an issue on GitHub.
+
+---
+
+Built with ❤️ for hackathons and research

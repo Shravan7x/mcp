@@ -1,0 +1,437 @@
+{
+  "timestamp": "2025-11-29T00:04:21.235825",
+  "core_report": {
+    "timestamp": "2025-11-29T05:33:09.738917",
+    "video_url": "https://youtube.com/shorts/vA7InBsUjkE?feature=share",
+    "video_id": "vA7InBsUjkE",
+    "risk_level": "high",
+    "confidence": 0.8,
+    "indicators": [
+      "Numerical discrepancies detected"
+    ],
+    "similar_videos_count": 1,
+    "top_similar_videos": [
+      {
+        "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+        "channel": "Shriyush",
+        "similarity": 0.67,
+        "url": "https://youtube.com/watch?v=mwZKqllX6CE"
+      }
+    ],
+    "llm_assessment": "The video appears to be a promotional advertisement for a hackathon event in Pune, and the information provided seems to be factual and related to the event. However, without further context or verification of the event's legitimacy, there is a low to moderate risk of potential misinformation, such as inaccurate event details or misleading prize information.",
+    "recommendations": [
+      "High risk detected - verify content with original sources",
+      "Check for numerical discrepancies",
+      "Report suspicious videos if confirmed fake"
+    ]
+  },
+  "misinfo_report": {
+    "original_transcript": "Transcription(text=\" Hey everyone, I am excited to share with you that we are hosting an amazing hackathon in Pune on 28th November. It's the full day of innovation, coding and collaboration. Whether you are a pro or a beginner, it's your chance to showcase your skills. Also, we have a massive prize pool of 10 lakh rupees. So gather your team, bring your ideas and innovate something incredible. See you there.\", x_groq={'id': 'req_01kb6er7pre1t9a7tst7mvczf6'})",
+    "candidate_transcript": "Transcription(text=\" Hey everyone, I'm excited to share with you that we are hosting an amazing hackathon in Thailand on 29th of November. It's the full day of collaboration, innovation and coding. Whether you are a pro or a beginner, it's your chance to showcase your skills. Also, we have a massive price full of 10 lakh rupees. So gather your team, bring your ideas and get ready to build something innovative. Hey, see you there.\", x_groq={'id': 'req_01kb6erbt0e1tt0mc41094nczd'})",
+    "comparison": {
+      "original_sentence_count": 6,
+      "candidate_sentence_count": 6,
+      "matched_sentences": [
+        {
+          "original": "Transcription(text=\" Hey everyone, I am excited to share with you that we are hosting an amazing hackathon in Pune on 28th November.",
+          "candidate": "Transcription(text=\" Hey everyone, I'm excited to share with you that we are hosting an amazing hackathon in Thailand on 29th of November.",
+          "score": 0.6949
+        },
+        {
+          "original": "It's the full day of innovation, coding and collaboration.",
+          "candidate": "It's the full day of collaboration, innovation and coding.",
+          "score": 1.0
+        },
+        {
+          "original": "Whether you are a pro or a beginner, it's your chance to showcase your skills.",
+          "candidate": "Whether you are a pro or a beginner, it's your chance to showcase your skills.",
+          "score": 1.0
+        }
+      ],
+      "unmatched_candidate_sentences": [
+        "Also, we have a massive price full of 10 lakh rupees.",
+        "So gather your team, bring your ideas and get ready to build something innovative.",
+        "Hey, see you there.\", x_groq={'id': 'req_01kb6erbt0e1tt0mc41094nczd'})"
+      ],
+      "number_differences": {
+        "only_in_original": [],
+        "only_in_candidate": []
+      },
+      "indicators": [
+        "Many candidate sentences (3) don't match original"
+      ]
+    }
+  },
+  "ai_analysis": {},
+  "candidate_metadata": {
+    "video_id": "mwZKqllX6CE",
+    "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+    "description": "🚀 Pune Hackathon 2025 – Happening on 28th November!\nGet ready for a full day of innovation, coding, creativity, and teamwork! Whether you're a beginner or a pro, this hackathon is your chance to showcase your skills and build something amazing.\n\n💰 Prize Pool: ₹10,00,000 (10 Lakh!)\nJoin us, collaborate with brilliant minds, and stand a chance to win big!\n\n📅 Event Date: 28th November\n📍 Location: Pune\n👥 Who Can Participate?\n\nBeginners\n\nStudents\n\nProfessionals\n\nDevelopers\n\nInnovators & Creators\n\n✨ What to Expect:\n\n12+ hours of building\n\nReal-world problem statements\n\nExciting prizes\n\nNetworking with industry experts\n\nA high-energy tech environment\n\n🎯 Bring your ideas. Build your project. Win big.\nDon’t miss the biggest hackathon of the year!\n\n👉 Like, Share & Subscribe for more updates!\n👉 Drop your questions in the comments!\n\nPune Hackathon 2025\n\nHackathon in Pune\n\nCoding competition Pune\n\n28 November hackathon\n\nHackathon prize pool 10 lakh\n\nTech event Pune\n\nCoding challenge India\n\nDeveloper event Pune\n\nProgramming competition 2025\n\nWin 10 lakh hackathon\n\nRegistration ending on 23rd November 2025\n\n#Hackathon #PuneHackathon #CodingCompetition #TechEvent #Developers #Innovation #Programming #Coders #Hackathon2025 #TechCommunity #PuneEvents",
+    "publishedAt": "2025-11-24T18:35:00Z",
+    "channel": "Shriyush",
+    "channel_id": "UCjat91mZBaSzFDC00e_R7Hw",
+    "categoryId": "22",
+    "tags": [],
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/mwZKqllX6CE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/mwZKqllX6CE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/mwZKqllX6CE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/mwZKqllX6CE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/mwZKqllX6CE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "duration": "PT25S",
+    "viewCount": 13,
+    "likeCount": 0,
+    "commentCount": 0,
+    "dislikeCount": null,
+    "channel_info": {
+      "id": "UCjat91mZBaSzFDC00e_R7Hw",
+      "title": "Shriyush",
+      "description": "",
+      "subscriberCount": "0"
+    },
+    "raw": {
+      "kind": "youtube#video",
+      "etag": "NEbd99ZBKFroUHm1aVHau2kSFrU",
+      "id": "mwZKqllX6CE",
+      "snippet": {
+        "publishedAt": "2025-11-24T18:35:00Z",
+        "channelId": "UCjat91mZBaSzFDC00e_R7Hw",
+        "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+        "description": "🚀 Pune Hackathon 2025 – Happening on 28th November!\nGet ready for a full day of innovation, coding, creativity, and teamwork! Whether you're a beginner or a pro, this hackathon is your chance to showcase your skills and build something amazing.\n\n💰 Prize Pool: ₹10,00,000 (10 Lakh!)\nJoin us, collaborate with brilliant minds, and stand a chance to win big!\n\n📅 Event Date: 28th November\n📍 Location: Pune\n👥 Who Can Participate?\n\nBeginners\n\nStudents\n\nProfessionals\n\nDevelopers\n\nInnovators & Creators\n\n✨ What to Expect:\n\n12+ hours of building\n\nReal-world problem statements\n\nExciting prizes\n\nNetworking with industry experts\n\nA high-energy tech environment\n\n🎯 Bring your ideas. Build your project. Win big.\nDon’t miss the biggest hackathon of the year!\n\n👉 Like, Share & Subscribe for more updates!\n👉 Drop your questions in the comments!\n\nPune Hackathon 2025\n\nHackathon in Pune\n\nCoding competition Pune\n\n28 November hackathon\n\nHackathon prize pool 10 lakh\n\nTech event Pune\n\nCoding challenge India\n\nDeveloper event Pune\n\nProgramming competition 2025\n\nWin 10 lakh hackathon\n\nRegistration ending on 23rd November 2025\n\n#Hackathon #PuneHackathon #CodingCompetition #TechEvent #Developers #Innovation #Programming #Coders #Hackathon2025 #TechCommunity #PuneEvents",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mwZKqllX6CE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mwZKqllX6CE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mwZKqllX6CE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mwZKqllX6CE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mwZKqllX6CE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shriyush",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+          "description": "🚀 Pune Hackathon 2025 – Happening on 28th November!\nGet ready for a full day of innovation, coding, creativity, and teamwork! Whether you're a beginner or a pro, this hackathon is your chance to showcase your skills and build something amazing.\n\n💰 Prize Pool: ₹10,00,000 (10 Lakh!)\nJoin us, collaborate with brilliant minds, and stand a chance to win big!\n\n📅 Event Date: 28th November\n📍 Location: Pune\n👥 Who Can Participate?\n\nBeginners\n\nStudents\n\nProfessionals\n\nDevelopers\n\nInnovators & Creators\n\n✨ What to Expect:\n\n12+ hours of building\n\nReal-world problem statements\n\nExciting prizes\n\nNetworking with industry experts\n\nA high-energy tech environment\n\n🎯 Bring your ideas. Build your project. Win big.\nDon’t miss the biggest hackathon of the year!\n\n👉 Like, Share & Subscribe for more updates!\n👉 Drop your questions in the comments!\n\nPune Hackathon 2025\n\nHackathon in Pune\n\nCoding competition Pune\n\n28 November hackathon\n\nHackathon prize pool 10 lakh\n\nTech event Pune\n\nCoding challenge India\n\nDeveloper event Pune\n\nProgramming competition 2025\n\nWin 10 lakh hackathon\n\nRegistration ending on 23rd November 2025\n\n#Hackathon #PuneHackathon #CodingCompetition #TechEvent #Developers #Innovation #Programming #Coders #Hackathon2025 #TechCommunity #PuneEvents"
+        },
+        "defaultAudioLanguage": "mr"
+      },
+      "contentDetails": {
+        "duration": "PT25S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "13",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  },
+  "original_metadata": {
+    "video_id": "vA7InBsUjkE",
+    "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+    "description": "🚀 Pune Hackathon 2025 – Happening on 28th November!\nGet ready for a full day of innovation, coding, creativity, and teamwork! Whether you're a beginner or a pro, this hackathon is your chance to showcase your skills and build something amazing.\n\n💰 Prize Pool: ₹10,00,000 (10 Lakh!)\nJoin us, collaborate with brilliant minds, and stand a chance to win big!\n\n📅 Event Date: 28th November\n📍 Location: Pune\n👥 Who Can Participate?\n\nBeginners\n\nStudents\n\nProfessionals\n\nDevelopers\n\nInnovators & Creators\n\n✨ What to Expect:\n\n12+ hours of building\n\nReal-world problem statements\n\nExciting prizes\n\nNetworking with industry experts\n\nA high-energy tech environment\n\n🎯 Bring your ideas. Build your project. Win big.\nDon’t miss the biggest hackathon of the year!\n\n👉 Like, Share & Subscribe for more updates!\n👉 Drop your questions in the comments!\n\nPune Hackathon 2025\n\nHackathon in Pune\n\nCoding competition Pune\n\n28 November hackathon\n\nHackathon prize pool 10 lakh\n\nTech event Pune\n\nCoding challenge India\n\nDeveloper event Pune\n\nProgramming competition 2025\n\nWin 10 lakh hackathon\n\nRegistration ending on 23rd November 2025\n\n#Hackathon #PuneHackathon #CodingCompetition #TechEvent #Developers #Innovation #Programming #Coders #Hackathon2025 #TechCommunity #PuneEvents",
+    "publishedAt": "2025-11-24T17:30:35Z",
+    "channel": "Shravan Patel",
+    "channel_id": "UC4qoLavWjPjpsCAn8fO8QrA",
+    "categoryId": "22",
+    "tags": [
+      "Pune hackathon",
+      "hackathon 2025",
+      "hackathon pune 2025",
+      "coding competition",
+      "coding competition india",
+      "hackathon india",
+      "pune tech events",
+      "win 10 lakh prize",
+      "programming competition",
+      "developer event india",
+      "hackathon announcement",
+      "tech event pune",
+      "coding challenge",
+      "innovation event",
+      "software developers india",
+      "28 november hackathon",
+      "hackathon prize pool",
+      "indian coders",
+      "coding community india",
+      "learn to code event"
+    ],
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/vA7InBsUjkE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/vA7InBsUjkE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/vA7InBsUjkE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/vA7InBsUjkE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/vA7InBsUjkE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "duration": "PT27S",
+    "viewCount": 78,
+    "likeCount": null,
+    "commentCount": 0,
+    "dislikeCount": null,
+    "channel_info": {
+      "id": "UC4qoLavWjPjpsCAn8fO8QrA",
+      "title": "Shravan Patel",
+      "description": "",
+      "subscriberCount": "0"
+    },
+    "raw": {
+      "kind": "youtube#video",
+      "etag": "ULLlbj4UwZCiBIt8wD7xOq3dFJ8",
+      "id": "vA7InBsUjkE",
+      "snippet": {
+        "publishedAt": "2025-11-24T17:30:35Z",
+        "channelId": "UC4qoLavWjPjpsCAn8fO8QrA",
+        "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+        "description": "🚀 Pune Hackathon 2025 – Happening on 28th November!\nGet ready for a full day of innovation, coding, creativity, and teamwork! Whether you're a beginner or a pro, this hackathon is your chance to showcase your skills and build something amazing.\n\n💰 Prize Pool: ₹10,00,000 (10 Lakh!)\nJoin us, collaborate with brilliant minds, and stand a chance to win big!\n\n📅 Event Date: 28th November\n📍 Location: Pune\n👥 Who Can Participate?\n\nBeginners\n\nStudents\n\nProfessionals\n\nDevelopers\n\nInnovators & Creators\n\n✨ What to Expect:\n\n12+ hours of building\n\nReal-world problem statements\n\nExciting prizes\n\nNetworking with industry experts\n\nA high-energy tech environment\n\n🎯 Bring your ideas. Build your project. Win big.\nDon’t miss the biggest hackathon of the year!\n\n👉 Like, Share & Subscribe for more updates!\n👉 Drop your questions in the comments!\n\nPune Hackathon 2025\n\nHackathon in Pune\n\nCoding competition Pune\n\n28 November hackathon\n\nHackathon prize pool 10 lakh\n\nTech event Pune\n\nCoding challenge India\n\nDeveloper event Pune\n\nProgramming competition 2025\n\nWin 10 lakh hackathon\n\nRegistration ending on 23rd November 2025\n\n#Hackathon #PuneHackathon #CodingCompetition #TechEvent #Developers #Innovation #Programming #Coders #Hackathon2025 #TechCommunity #PuneEvents",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vA7InBsUjkE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vA7InBsUjkE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vA7InBsUjkE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vA7InBsUjkE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vA7InBsUjkE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shravan Patel",
+        "tags": [
+          "Pune hackathon",
+          "hackathon 2025",
+          "hackathon pune 2025",
+          "coding competition",
+          "coding competition india",
+          "hackathon india",
+          "pune tech events",
+          "win 10 lakh prize",
+          "programming competition",
+          "developer event india",
+          "hackathon announcement",
+          "tech event pune",
+          "coding challenge",
+          "innovation event",
+          "software developers india",
+          "28 november hackathon",
+          "hackathon prize pool",
+          "indian coders",
+          "coding community india",
+          "learn to code event"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Pune’s Biggest Hackathon on 28th Nov | Win ₹10 Lakh! 🚀",
+          "description": "🚀 Pune Hackathon 2025 – Happening on 28th November!\nGet ready for a full day of innovation, coding, creativity, and teamwork! Whether you're a beginner or a pro, this hackathon is your chance to showcase your skills and build something amazing.\n\n💰 Prize Pool: ₹10,00,000 (10 Lakh!)\nJoin us, collaborate with brilliant minds, and stand a chance to win big!\n\n📅 Event Date: 28th November\n📍 Location: Pune\n👥 Who Can Participate?\n\nBeginners\n\nStudents\n\nProfessionals\n\nDevelopers\n\nInnovators & Creators\n\n✨ What to Expect:\n\n12+ hours of building\n\nReal-world problem statements\n\nExciting prizes\n\nNetworking with industry experts\n\nA high-energy tech environment\n\n🎯 Bring your ideas. Build your project. Win big.\nDon’t miss the biggest hackathon of the year!\n\n👉 Like, Share & Subscribe for more updates!\n👉 Drop your questions in the comments!\n\nPune Hackathon 2025\n\nHackathon in Pune\n\nCoding competition Pune\n\n28 November hackathon\n\nHackathon prize pool 10 lakh\n\nTech event Pune\n\nCoding challenge India\n\nDeveloper event Pune\n\nProgramming competition 2025\n\nWin 10 lakh hackathon\n\nRegistration ending on 23rd November 2025\n\n#Hackathon #PuneHackathon #CodingCompetition #TechEvent #Developers #Innovation #Programming #Coders #Hackathon2025 #TechCommunity #PuneEvents"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT27S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "78",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  },
+  "frame_analysis": {
+    "original_frames": [
+      {
+        "ts": 0.0,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0000.jpg"
+      },
+      {
+        "ts": 2.5048408710217758,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0001.jpg"
+      },
+      {
+        "ts": 5.0096817420435515,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0002.jpg"
+      },
+      {
+        "ts": 7.514522613065327,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0003.jpg"
+      },
+      {
+        "ts": 10.019363484087103,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0004.jpg"
+      },
+      {
+        "ts": 12.524204355108878,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0005.jpg"
+      },
+      {
+        "ts": 15.029045226130654,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0006.jpg"
+      },
+      {
+        "ts": 17.53388609715243,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0007.jpg"
+      },
+      {
+        "ts": 20.038726968174206,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0008.jpg"
+      },
+      {
+        "ts": 22.54356783919598,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0009.jpg"
+      },
+      {
+        "ts": 25.048408710217757,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0010.jpg"
+      }
+    ],
+    "candidate_frames": [
+      {
+        "ts": 0.0,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0000.jpg"
+      },
+      {
+        "ts": 2.5,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0001.jpg"
+      },
+      {
+        "ts": 5.0,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0002.jpg"
+      },
+      {
+        "ts": 7.5,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0003.jpg"
+      },
+      {
+        "ts": 10.0,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0004.jpg"
+      },
+      {
+        "ts": 12.5,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0005.jpg"
+      },
+      {
+        "ts": 15.0,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0006.jpg"
+      },
+      {
+        "ts": 17.5,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0007.jpg"
+      },
+      {
+        "ts": 20.0,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0008.jpg"
+      },
+      {
+        "ts": 22.5,
+        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0009.jpg"
+      }
+    ],
+    "face_matches": [],
+    "matched_count": 0,
+    "total_pairs": 0,
+    "avg_orig_blur": 0.0,
+    "avg_cand_blur": 0.16996579109726465,
+    "deepfake_confidence": 0.5,
+    "notes": "This is a heuristic indicator; not definitive proof of deepfake."
+  },
+  "candidate_reach_estimate": {
+    "view_count": 13,
+    "channel_subscribers": 0,
+    "potential_reach": 14,
+    "estimated_affected": 6
+  },
+  "original_reach_estimate": {
+    "view_count": 78,
+    "channel_subscribers": 0,
+    "potential_reach": 85,
+    "estimated_affected": 39
+  }
+}

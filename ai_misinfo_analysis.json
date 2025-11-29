@@ -1,0 +1,24 @@
+{
+  "backend": "mcp_agent",
+  "raw_response": "```json\n{\n  \"verdict\": \"FAKE\",\n  \"confidence\": 0.8,\n  \"explanation\": \"The candidate transcript contains manipulated information, including a different location and date for the hackathon. The original transcript mentions Pune as the location and 28th November as the date, while the candidate transcript mentions Thailand and 29th of November. Additionally, there are slight changes in the wording of some sentences. These discrepancies suggest that the candidate transcript is not an accurate representation of the original transcript.\",\n  \"misinformation\": [\n    \"Location of the hackathon changed from Pune to Thailand\",\n    \"Date of the hackathon changed from 28th November to 29th November\",\n    \"Change in sentence wording: 'price full' instead of 'prize pool'\"\n  ],\n  \"evidence\": [\n    \"Sentence-level comparison shows a score of 0.6949 for the first sentence, indicating a significant difference\",\n    \"Unmatched candidate sentences include 'Also, we have a massive price full of 10 lakh rupees.' and 'So gather your team, bring your ideas and get ready to build something innovative.'\"\n  ],\n  \"impact\": \"The likely impact of this misinformation is medium, as it may cause confusion among potential participants who are interested in attending the hackathon. The incorrect location and date may lead to people showing up at the wrong place and time, resulting in disappointment and wasted time. However, the impact is not high, as the hackathon is not a critical event that can cause significant harm to individuals or communities.\",\n  \"recommendations\": [\n    \"Verify the accuracy of the information with the event organizers\",\n    \"Flag the candidate video as potentially misleading\",\n    \"Notify the platform where the candidate video is hosted to remove or correct the video\",\n    \"Publish a correction to inform potential participants of the correct location and date of the hackathon\"\n  ],\n  \"summary\": \"The candidate transcript is likely fake due to discrepancies in location, date, and sentence wording, and may cause medium-level impact among potential participants.\"\n}\n```",
+  "verdict": "FAKE",
+  "confidence": 0.8,
+  "explanation": "The candidate transcript contains manipulated information, including a different location and date for the hackathon. The original transcript mentions Pune as the location and 28th November as the date, while the candidate transcript mentions Thailand and 29th of November. Additionally, there are slight changes in the wording of some sentences. These discrepancies suggest that the candidate transcript is not an accurate representation of the original transcript.",
+  "misinformation": [
+    "Location of the hackathon changed from Pune to Thailand",
+    "Date of the hackathon changed from 28th November to 29th November",
+    "Change in sentence wording: 'price full' instead of 'prize pool'"
+  ],
+  "evidence": [
+    "Sentence-level comparison shows a score of 0.6949 for the first sentence, indicating a significant difference",
+    "Unmatched candidate sentences include 'Also, we have a massive price full of 10 lakh rupees.' and 'So gather your team, bring your ideas and get ready to build something innovative.'"
+  ],
+  "impact": "The likely impact of this misinformation is medium, as it may cause confusion among potential participants who are interested in attending the hackathon. The incorrect location and date may lead to people showing up at the wrong place and time, resulting in disappointment and wasted time. However, the impact is not high, as the hackathon is not a critical event that can cause significant harm to individuals or communities.",
+  "recommendations": [
+    "Verify the accuracy of the information with the event organizers",
+    "Flag the candidate video as potentially misleading",
+    "Notify the platform where the candidate video is hosted to remove or correct the video",
+    "Publish a correction to inform potential participants of the correct location and date of the hackathon"
+  ],
+  "summary": "The candidate transcript is likely fake due to discrepancies in location, date, and sentence wording, and may cause medium-level impact among potential participants."
+}

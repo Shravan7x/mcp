@@ -1,0 +1,31 @@
+# Core framework
+langgraph
+langchain
+langchain-groq
+langchain-core
+
+# APIs
+groq
+google-api-python-client
+google-auth
+
+# YouTube download
+yt-dlp
+
+# Processing
+ffmpeg-python
+scikit-learn
+nltk
+
+# Utilities
+python-dotenv
+
+opencv-python
+
+numpy
+
+face_recognition
+dlib
+
+
+openai-whisper
