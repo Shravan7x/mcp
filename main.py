@@ -99,11 +99,11 @@ async def main():
         if report.get("indicators"):
             print("\nRed Flags:")
             for indicator in report.get("indicators", []):
-                print(f"  • {indicator}")
+                print(f"  - {indicator}")
 
         print("\nRecommendations:")
         for rec in report.get("recommendations", []):
-            print(f"  • {rec}")
+            print(f"  - {rec}")
 
         if report.get("top_similar_videos"):
             print("\nTop Similar Videos:")
@@ -111,7 +111,7 @@ async def main():
                 print(f"  {i}. {video.get('title')}")
                 print(f"     Similarity: {video.get('similarity', 0):.0%} | {video.get('url')}")
 
-        print(f"\n✓ Full report saved to: {args.output}")
+        print(f"\n[OK] Full report saved to: {args.output}")
 
         # ------------------ Automatic transcript comparison ------------------
         top_candidates = report.get("top_similar_videos", [])
@@ -142,7 +142,7 @@ async def main():
         with open(args.misinfo, "w", encoding="utf-8") as f:
             json.dump(misinfo, f, indent=2, ensure_ascii=False)
 
-        print(f"\n✓ Misinformation transcript comparison saved to: {args.misinfo}")
+        print(f"\n[OK] Misinformation transcript comparison saved to: {args.misinfo}")
 
         # ------------------ Optional AI analysis step (async call) ------------------
         ai_analysis = {}
@@ -152,10 +152,10 @@ async def main():
                 ai_analysis = await analyze_misinfo_with_ai(misinfo)
                 with open("ai_misinfo_analysis.json", "w", encoding="utf-8") as fh:
                     json.dump(ai_analysis, fh, indent=2, ensure_ascii=False)
-                print("✓ AI analysis saved to: ai_misinfo_analysis.json")
+                print("[OK] AI analysis saved to: ai_misinfo_analysis.json")
                 print("Verdict:", ai_analysis.get("verdict"), "| Confidence:", ai_analysis.get("confidence"))
             except Exception as ex:
-                print(f"✗ AI analysis failed: {ex}")
+                print(f"[ERROR] AI analysis failed: {ex}")
                 ai_analysis = {"error": str(ex)}
 
         # ------------------ Full audit: metadata + frame analysis + final report ------------------
@@ -169,12 +169,12 @@ async def main():
                     cand_vid = extract_video_id_from_url(candidate_url) or candidate.get("video_id")
                     if cand_vid:
                         candidate_meta = fetch_video_metadata(cand_vid)
-                        print("✓ Candidate metadata fetched")
+                        print("[OK] Candidate metadata fetched")
                 except Exception as e:
-                    print("✗ Candidate metadata fetch failed:", e)
+                    print("[ERROR] Candidate metadata fetch failed:", e)
                     candidate_meta = {"error": str(e)}
             else:
-                print("⚠ yt_utils not available; skipping candidate metadata")
+                print("[WARN] yt_utils not available; skipping candidate metadata")
 
             # Original metadata (if original is a YouTube URL)
             original_meta = {}
@@ -183,9 +183,9 @@ async def main():
                     orig_vid = extract_video_id_from_url(original_source) or None
                     if orig_vid:
                         original_meta = fetch_video_metadata(orig_vid)
-                        print("✓ Original metadata fetched")
+                        print("[OK] Original metadata fetched")
                 except Exception as e:
-                    print("✗ Original metadata fetch failed:", e)
+                    print("[ERROR] Original metadata fetch failed:", e)
                     original_meta = {"error": str(e)}
             else:
                 # if local file, there's no YouTube metadata
@@ -197,12 +197,12 @@ async def main():
                 try:
                     print("\nComparing frames and computing visual indicators (this can be slow)...")
                     frame_analysis = compare_videos_frames(original_source, candidate_url, sample_rate_sec=args.sample_rate)
-                    print("✓ Frame comparison complete. deepfake_confidence:", frame_analysis.get("deepfake_confidence"))
+                    print("[OK] Frame comparison complete. deepfake_confidence:", frame_analysis.get("deepfake_confidence"))
                 except Exception as e:
-                    print("✗ Frame comparison failed:", e)
+                    print("[ERROR] Frame comparison failed:", e)
                     frame_analysis = {"error": str(e)}
             else:
-                print("⚠ frame_compare not available; skipping visual analysis")
+                print("[WARN] frame_compare not available; skipping visual analysis")
                 frame_analysis = {}
 
             # Build final merged report
@@ -211,12 +211,12 @@ async def main():
                     final_report = build_final_report(report, misinfo, ai_analysis, candidate_meta, original_meta, frame_analysis)
                     with open("final_report.json", "w", encoding="utf-8") as fh:
                         json.dump(final_report, fh, indent=2, ensure_ascii=False)
-                    print("✓ Final merged report saved to: final_report.json")
+                    print("[OK] Final merged report saved to: final_report.json")
                 except Exception as e:
-                    print("✗ Failed to build/save final report:", e)
+                    print("[ERROR] Failed to build/save final report:", e)
                     final_report = {"error": str(e)}
             else:
-                print("⚠ report_generator not available; cannot build final report")
+                print("[WARN] report_generator not available; cannot build final report")
                 final_report = {}
 
             # Generate human-readable report (markdown) via agent (async)
@@ -227,16 +227,16 @@ async def main():
                     markdown = human.get("markdown") or str(human.get("raw", ""))
                     with open("final_report.md", "w", encoding="utf-8") as fh:
                         fh.write(markdown)
-                    print("✓ Human-readable report saved to: final_report.md")
+                    print("[OK] Human-readable report saved to: final_report.md")
                 except Exception as e:
-                    print("✗ Human report generation failed:", e)
+                    print("[ERROR] Human report generation failed:", e)
             else:
-                print("⚠ generate_human_report not available or final_report missing; skipping human report")
+                print("[WARN] generate_human_report not available or final_report missing; skipping human report")
 
         print("=" * 60 + "\n")
 
     except Exception as e:
-        print(f"\n✗ Error: {e}\n")
+        print(f"\n[ERROR] {e}\n")
         return 1
 
     return 0

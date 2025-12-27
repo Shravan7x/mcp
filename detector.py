@@ -109,7 +109,7 @@ class DeepfakeDetector:
         video_id = self.extract_video_id(state["video_url"])
         state["video_id"] = video_id
         state["messages"] = [HumanMessage(content=f"Analyzing: {state['video_url']}")]
-        print(f"✓ Video ID: {video_id}")
+        print(f"[OK] Video ID: {video_id}")
         return state
 
     def get_metadata_node(self, state: AgentState) -> AgentState:
@@ -132,14 +132,14 @@ class DeepfakeDetector:
                 # For now, use title + description as "transcript"
                 state["transcript"] = f"{title}. {description}"
 
-                print(f"✓ Title: {title[:50]}...")
-                print(f"✓ Description length: {len(description)} chars")
+                print(f"[OK] Title: {title[:50]}...")
+                print(f"[OK] Description length: {len(description)} chars")
             else:
-                print("✗ Video not found")
+                print("[WARN] Video not found")
                 state["transcript"] = ""
 
         except Exception as e:
-            print(f"✗ Error: {str(e)}")
+            print(f"[ERROR] Metadata fetch failed: {str(e)}")
             state["transcript"] = ""
 
         return state
@@ -152,7 +152,7 @@ class DeepfakeDetector:
         words = re.findall(r"\b[a-z]{3,}\b", state["transcript"].lower())
         keywords = " ".join(sorted(set(words), key=words.count, reverse=True)[:5])
 
-        print(f"✓ Search keywords: {keywords}")
+        print(f"[OK] Search keywords: {keywords}")
 
         try:
             request = self.youtube.search().list(
@@ -175,10 +175,10 @@ class DeepfakeDetector:
                 )
 
             state["youtube_results"] = results
-            print(f"✓ Found {len(results)} videos")
+            print(f"[OK] Found {len(results)} videos")
 
         except Exception as e:
-            print(f"✗ Error: {str(e)}")
+            print(f"[ERROR] Search failed: {str(e)}")
             state["youtube_results"] = []
 
         return state
@@ -212,7 +212,7 @@ class DeepfakeDetector:
             "total_compared": len(state["youtube_results"]),
         }
 
-        print(f"✓ Found {len(matches)} similar videos")
+        print(f"[OK] Found {len(matches)} similar videos")
         return state
 
     def analyze_node(self, state: AgentState) -> AgentState:
@@ -272,7 +272,7 @@ Provide a brief risk assessment (1-2 sentences)."""
                 analysis["llm_assessment"] = "LLM analysis unavailable"
 
         state["analysis"] = analysis
-        print(f"✓ Risk level: {analysis['risk_level'].upper()}")
+        print(f"[OK] Risk level: {analysis['risk_level'].upper()}")
 
         return state
 
@@ -307,7 +307,7 @@ Provide a brief risk assessment (1-2 sentences)."""
         }
 
         state["final_report"] = report
-        print("✓ Report generated")
+        print("[OK] Report generated")
 
         return state
 

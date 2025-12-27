@@ -1,7 +1,7 @@
 {
-  "timestamp": "2025-11-29T00:04:21.235825",
+  "timestamp": "2025-11-29T01:59:50.056141",
   "core_report": {
-    "timestamp": "2025-11-29T05:33:09.738917",
+    "timestamp": "2025-11-29T07:29:00.752353",
     "video_url": "https://youtube.com/shorts/vA7InBsUjkE?feature=share",
     "video_id": "vA7InBsUjkE",
     "risk_level": "high",
@@ -26,8 +26,8 @@
     ]
   },
   "misinfo_report": {
-    "original_transcript": "Transcription(text=\" Hey everyone, I am excited to share with you that we are hosting an amazing hackathon in Pune on 28th November. It's the full day of innovation, coding and collaboration. Whether you are a pro or a beginner, it's your chance to showcase your skills. Also, we have a massive prize pool of 10 lakh rupees. So gather your team, bring your ideas and innovate something incredible. See you there.\", x_groq={'id': 'req_01kb6er7pre1t9a7tst7mvczf6'})",
-    "candidate_transcript": "Transcription(text=\" Hey everyone, I'm excited to share with you that we are hosting an amazing hackathon in Thailand on 29th of November. It's the full day of collaboration, innovation and coding. Whether you are a pro or a beginner, it's your chance to showcase your skills. Also, we have a massive price full of 10 lakh rupees. So gather your team, bring your ideas and get ready to build something innovative. Hey, see you there.\", x_groq={'id': 'req_01kb6erbt0e1tt0mc41094nczd'})",
+    "original_transcript": "Transcription(text=\" Hey everyone, I am excited to share with you that we are hosting an amazing hackathon in Pune on 28th November. It's the full day of innovation, coding and collaboration. Whether you are a pro or a beginner, it's your chance to showcase your skills. Also, we have a massive prize pool of 10 lakh rupees. So gather your team, bring your ideas and innovate something incredible. See you there.\", x_groq={'id': 'req_01kb6nc9pzftnayxrbg1yyxjsm'})",
+    "candidate_transcript": "Transcription(text=\" Hey everyone, I'm excited to share with you that we are hosting an amazing hackathon in Thailand on 29th of November. It's the full day of collaboration, innovation and coding. Whether you are a pro or a beginner, it's your chance to showcase your skills. Also, we have a massive price full of 10 lakh rupees. So gather your team, bring your ideas and get ready to build something innovative. Hey, see you there.\", x_groq={'id': 'req_01kb6ncewzfha937bn3kfw529e'})",
     "comparison": {
       "original_sentence_count": 6,
       "candidate_sentence_count": 6,
@@ -51,7 +51,7 @@
       "unmatched_candidate_sentences": [
         "Also, we have a massive price full of 10 lakh rupees.",
         "So gather your team, bring your ideas and get ready to build something innovative.",
-        "Hey, see you there.\", x_groq={'id': 'req_01kb6erbt0e1tt0mc41094nczd'})"
+        "Hey, see you there.\", x_groq={'id': 'req_01kb6ncewzfha937bn3kfw529e'})"
       ],
       "number_differences": {
         "only_in_original": [],
@@ -326,101 +326,7 @@
     }
   },
   "frame_analysis": {
-    "original_frames": [
-      {
-        "ts": 0.0,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0000.jpg"
-      },
-      {
-        "ts": 2.5048408710217758,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0001.jpg"
-      },
-      {
-        "ts": 5.0096817420435515,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0002.jpg"
-      },
-      {
-        "ts": 7.514522613065327,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0003.jpg"
-      },
-      {
-        "ts": 10.019363484087103,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0004.jpg"
-      },
-      {
-        "ts": 12.524204355108878,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0005.jpg"
-      },
-      {
-        "ts": 15.029045226130654,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0006.jpg"
-      },
-      {
-        "ts": 17.53388609715243,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0007.jpg"
-      },
-      {
-        "ts": 20.038726968174206,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0008.jpg"
-      },
-      {
-        "ts": 22.54356783919598,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0009.jpg"
-      },
-      {
-        "ts": 25.048408710217757,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_hk0rp90q\\frame_0010.jpg"
-      }
-    ],
-    "candidate_frames": [
-      {
-        "ts": 0.0,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0000.jpg"
-      },
-      {
-        "ts": 2.5,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0001.jpg"
-      },
-      {
-        "ts": 5.0,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0002.jpg"
-      },
-      {
-        "ts": 7.5,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0003.jpg"
-      },
-      {
-        "ts": 10.0,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0004.jpg"
-      },
-      {
-        "ts": 12.5,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0005.jpg"
-      },
-      {
-        "ts": 15.0,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0006.jpg"
-      },
-      {
-        "ts": 17.5,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0007.jpg"
-      },
-      {
-        "ts": 20.0,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0008.jpg"
-      },
-      {
-        "ts": 22.5,
-        "path": "C:\\Users\\ASUS\\AppData\\Local\\Temp\\frames_tdfselrz\\frame_0009.jpg"
-      }
-    ],
-    "face_matches": [],
-    "matched_count": 0,
-    "total_pairs": 0,
-    "avg_orig_blur": 0.0,
-    "avg_cand_blur": 0.16996579109726465,
-    "deepfake_confidence": 0.5,
-    "notes": "This is a heuristic indicator; not definitive proof of deepfake."
+    "error": "WARNING: \"-f best\" selects the best pre-merged format which is often not the best option.\n         To let yt-dlp download and merge the best available formats, simply do not pass any format selection.\n         If you know what you are doing and want only the best pre-merged format, use \"-f b\" instead to suppress this warning\nWARNING: [youtube] No supported JavaScript runtime could be found. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one. To silence this warning, you can use  --extractor-args \"youtube:player_client=default\"\nWARNING: [youtube] vA7InBsUjkE: Some web_safari client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\nWARNING: [youtube] vA7InBsUjkE: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details\n\r\nERROR: Interrupted by user\r\n"
   },
   "candidate_reach_estimate": {
     "view_count": 13,
